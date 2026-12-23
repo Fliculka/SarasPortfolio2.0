@@ -1,0 +1,27 @@
+body {
+    text-align: center;
+}
+nav ul {
+    display: inline-flex;
+    gap: 20px;
+}
+.saraImages {
+    max-width: 500px;
+    float: inline-start;
+}
+.pageOne {
+    display: inline-flex;
+    text-align: left;
+}
+.pageOne p, h1 {
+    display: block;
+}
+.pageOne h1 {
+    font-size: 7rem;
+    padding: 1rem 0rem;
+    line-height: 8rem;
+}
+.pageOne p {
+    text-align: left;
+    max-width: 70%;
+}
