@@ -1,9 +1,66 @@
+/*A reset our web teacher advised we use*/
+/*Note for the terra fraud squad: It was just pasted in, I didn't spend any time manually rewriting it -_-*/
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    interpolate-size: allow-keywords;
+  }
+}
+
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+input, button, textarea, select {
+  font: inherit;
+}
+
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  text-wrap: balance;
+}
+/*---------------------------------------------------------------------*/
+/* STYLES DOWN HERE */
+/*---------------------------------------------------------------------*/
+.plus-jakarta-sans {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
 body {
     text-align: center;
+    font-family: Plus Jakarta Sans;
 }
 nav ul {
     display: inline-flex;
     gap: 20px;
+}
+nav ul li {
+    text-decoration: none;
+}
+nav ul li a {
+    font-size: 1.5rem;
 }
 .saraImages {
     max-width: 500px;
