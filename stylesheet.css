@@ -159,3 +159,28 @@ nav ul li a:hover {
     color: #762e3f;
     max-width: 60vw;
 }
+.pageThree {
+    text-align: center;
+    padding: 1rem;
+    h2 {
+        font-size: 4rem;
+        padding: 0rem 0rem 3rem 0rem;
+        color: #E8DDDD;
+    }
+}
+.cards {
+    text-align: left;
+    display: inline-flex;
+    gap: 1rem;
+    align-items: center;
+}
+.card {
+    margin: auto;
+    padding: 2rem;
+    background-color: #E8DDDD;
+    max-width: 20%;
+    h3 {
+        font-size: 2rem;
+        padding: 0rem 0rem 1rem 0rem;
+    }
+}
