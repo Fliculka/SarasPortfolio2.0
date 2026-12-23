@@ -42,9 +42,13 @@ h1, h2, h3, h4, h5, h6 {
 /*---------------------------------------------------------------------*/
 /* STYLES DOWN HERE */
 /*---------------------------------------------------------------------*/
+::selection {
+    background-color: #E8DDDD;
+    color: #762e3f;
+}
 html {
-    background-color: #ba7787;
-background-image: url("data:image/svg+xml,%3Csvg width='44' height='12' viewBox='0 0 44 12' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M20 12v-2L0 0v10l4 2h16zm18 0l4-2V0L22 10v2h16zM20 0v8L4 0h16zm18 0L22 8V0h16z' fill='%23762e3f' fill-opacity='0.4' fill-rule='evenodd'/%3E%3C/svg%3E");
+background-color: #9d4659;
+background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23762e3f' fill-opacity='0.4'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
 }
 .plus-jakarta-sans {
   font-family: "Plus Jakarta Sans", sans-serif;
@@ -91,3 +95,36 @@ nav ul li a {
     font-size: 1.5rem;
     max-width: 90%;
 }
+/*Pasted from the old verion of the site - Edited to be better*/
+nav ul {
+    top: 0%;
+    line-height: 2em;
+    width: 100%;
+    margin: 0;
+    font-size: 1.5em;
+    display: flex;
+    justify-content: space-evenly;
+    background-color:#E8DDDD;
+    gap: 1%;
+    animation: navbar 2s infinite linear;
+    
+    flex-wrap: wrap;
+    flex-direction: row;
+    white-space: nowrap;
+}
+nav ul li {
+    display: inline-flex;
+    list-style-type: none;
+    text-decoration: none;
+    text-align: center;
+}
+nav ul li a {
+    padding: 1%;
+    text-decoration: none;
+    color: #762e3f;
+}
+nav ul li a:hover {
+    text-shadow: 0px 0px #541524;
+    font-weight: 600;
+}
+/*End of the nav bar stuff*/
