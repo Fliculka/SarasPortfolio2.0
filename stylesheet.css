@@ -59,20 +59,6 @@ background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox=
 body {
     font-family: Plus Jakarta Sans;
 }
-nav {
-    text-align: center;
-    text-decoration: none;
-}
-nav ul {
-    display: inline-flex;
-    gap: 20px;
-}
-nav ul li {
-    text-decoration: none;
-}
-nav ul li a {
-    font-size: 1.5rem;
-}
 .saraImages {
     max-width: 25vw;
     float: inline-start;
@@ -179,8 +165,12 @@ nav ul li a:hover {
     padding: 2rem;
     background-color: #E8DDDD;
     max-width: 20%;
+    height: 26vw;
     h3 {
         font-size: 2rem;
         padding: 0rem 0rem 1rem 0rem;
+    }
+    p {
+        padding: 0rem 0rem 0.5rem 0rem;
     }
 }
