@@ -74,7 +74,7 @@ nav ul li a {
     font-size: 1.5rem;
 }
 .saraImages {
-    max-width: 350px;
+    max-width: 25vw;
     float: inline-start;
     height:fit-content;
 }
@@ -140,9 +140,22 @@ nav ul li a:hover {
 }
 .pageTwo article {
     overflow-x: scroll;
-    display: inline-flex;
+    display: inline-block;
+    padding: 1vw;
 }
 .bg h2 {
     font-size: 5rem;
     color: #762e3f;
+}
+.pageTwo h2 {
+    padding: 0rem 0rem 3rem 0rem;
+}
+.pageTwo .saraImages {
+    float: inline-end;
+    position: absolute;
+    right: 0rem;
+}
+.bg p {
+    color: #762e3f;
+    max-width: 60vw;
 }
