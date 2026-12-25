@@ -46,42 +46,51 @@ h1, h2, h3, h4, h5, h6 {
     background-color: #d293dc;
     color: #2b202d;
 }
+
 html {
 background-color: #762e3f;
 background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23e8dddd' fill-opacity='0.11'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
 }
+
 .plus-jakarta-sans {
   font-family: "Plus Jakarta Sans", sans-serif;
   font-optical-sizing: auto;
   font-weight: 400;
   font-style: normal;
 }
+
 body {
     font-family: Plus Jakarta Sans;
 }
+
 .saraImages {
-    max-width: 25vw;
+    max-height: 95vh;
     float: inline-start;
     height:fit-content;
 }
+
 .pageOne .saraImages {
     position: relative;
     left: 0px;
 }
+
 .pageOne {
     display: inline-flex;
     text-align: left;
     color:#E8DDDD;
 }
+
 .pageOne h1 {
     font-size: 9rem;
     padding: 6rem 0rem 2rem 0rem;
     line-height: 8rem;
 }
+
 .pageOne h2 {
     font-size: 1.5rem;
     max-width: 90%;
 }
+
 /*Pasted from the old verion of the site - Edited to be better*/
 nav ul {
     top: 0%;
@@ -99,78 +108,107 @@ nav ul {
     flex-direction: row;
     white-space: nowrap;
 }
+
 nav ul li {
     display: inline-flex;
     list-style-type: none;
     text-decoration: none;
     text-align: center;
 }
+
 nav ul li a {
     padding: 1%;
     text-decoration: none;
     color: #762e3f;
 }
+
 nav ul li a:hover {
     text-shadow: 0px 0px #541524;
     font-weight: 600;
 }
+
 /*End of the nav bar stuff*/
 .bg {
     background-color: #E8DDDD;
     height: 100vh;
     width: 100%;
 }
+
 .nobg {
     height: 100vh;
     width: 100%;
 }
+
 .pageTwo article {
     overflow-x: scroll;
     display: inline-block;
     padding: 1vw;
 }
+
 .bg h2 {
     font-size: 5rem;
     color: #762e3f;
 }
+
 .pageTwo h2 {
     padding: 0rem 0rem 3rem 0rem;
 }
+
 .pageTwo .saraImages {
     float: inline-end;
     position: absolute;
     right: 0rem;
 }
+
 .bg p {
     color: #762e3f;
     max-width: 60vw;
 }
+
 .pageThree {
     text-align: center;
     padding: 1rem;
     h2 {
-        font-size: 4rem;
+        font-size: 5rem;
         padding: 0rem 0rem 3rem 0rem;
         color: #E8DDDD;
     }
 }
+
 .cards {
     text-align: left;
     display: inline-flex;
-    gap: 1rem;
+    gap: 0.5rem;
     align-items: center;
+    overflow: scroll;
 }
+
 .card {
     margin: auto;
     padding: 2rem;
     background-color: #E8DDDD;
-    max-width: 20%;
-    height: 26vw;
+    width: 25%;
+    height: 23rem;
+    color: #762e3f;
     h3 {
-        font-size: 2rem;
+        overflow-wrap:normal;
+        font-size: 1.5rem;
         padding: 0rem 0rem 1rem 0rem;
     }
     p {
         padding: 0rem 0rem 0.5rem 0rem;
+    }
+}
+
+.pageFour {
+    text-align: center;
+    
+    h2 {
+        font-size: 3rem;
+        padding: 0rem 0rem 3rem 0rem;
+        color: #E8DDDD;
+    }
+    .cards {
+        gap: 1rem;
     }
 }
