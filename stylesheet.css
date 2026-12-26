@@ -215,7 +215,6 @@ nav ul li a:hover {
 }
 .page {
     text-align: center;
-    padding: 2rem;
     align-items: center;
     max-width: 60%;
     margin: auto;
@@ -247,4 +246,21 @@ nav ul li a:hover {
         display: flex;
         margin: auto;
     }
+}
+.page h1 {
+    font-size: 4vw;
+    line-height: 6rem;
+    color: #E8DDDD;
+    padding: 0rem 0rem 1rem 0rem;
+    border-bottom:solid 5px #E8DDDD ;
+}
+.page h2 {
+    font-size: 2vw;
+    color: #E8DDDD;
+    padding: 2rem;
+}
+#end {
+    font-size: 1vw;
+    color: #E8DDDD;
+    padding: 6rem;
 }
