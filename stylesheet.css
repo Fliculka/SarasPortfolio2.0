@@ -81,13 +81,13 @@ body {
 }
 
 .pageOne h1 {
-    font-size: 9rem;
+    font-size: 9vw;
     padding: 6rem 0rem 2rem 0rem;
     line-height: 8rem;
 }
 
 .pageOne h2 {
-    font-size: 1.5rem;
+    font-size: 1.5vw;
     max-width: 90%;
 }
 
@@ -174,20 +174,20 @@ nav ul li a:hover {
         color: #E8DDDD;
     }
 }
-
 .cards {
     text-align: left;
     display: inline-flex;
     gap: 0.5rem;
     align-items: center;
     overflow: scroll;
+    flex-wrap: wrap;
+    
 }
-
 .card {
     margin: auto;
     padding: 2rem;
     background-color: #E8DDDD;
-    width: 25%;
+    width: 20rem;
     height: 23rem;
     color: #762e3f;
     h3 {
