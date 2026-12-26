@@ -168,6 +168,7 @@ nav ul li a:hover {
 .pageThree {
     text-align: center;
     padding: 1rem;
+    height: 100vh;
     h2 {
         font-size: 5rem;
         padding: 0rem 0rem 3rem 0rem;
@@ -188,7 +189,7 @@ nav ul li a:hover {
     padding: 2rem;
     background-color: #E8DDDD;
     width: 20rem;
-    height: 23rem;
+    height: 50vh;
     color: #762e3f;
     h3 {
         overflow-wrap:normal;
@@ -202,7 +203,7 @@ nav ul li a:hover {
 
 .pageFour {
     text-align: center;
-    
+    height: 100vh;
     h2 {
         font-size: 3rem;
         padding: 0rem 0rem 3rem 0rem;
@@ -210,5 +211,40 @@ nav ul li a:hover {
     }
     .cards {
         gap: 1rem;
+    }
+}
+.page {
+    text-align: center;
+    padding: 2rem;
+    align-items: center;
+    max-width: 60%;
+    margin: auto;
+}
+.cards2 {
+    display: inline-flex;
+    gap: 0.5rem;
+    align-items: center;
+    overflow: scroll;
+    flex-wrap: wrap;
+    
+}
+.card2 {
+    text-align: center;
+    margin: auto;
+    padding: 1rem;
+    background-color: #E8DDDD;
+    width: 20rem;
+    color: #762e3f;
+    h3 {
+        overflow-wrap:normal;
+        font-size: 1.5rem;
+        padding: 0rem 0rem 1rem 0rem;
+    }
+    p {
+        padding: 0rem 0rem 0.5rem 0rem;
+    }
+    img {
+        display: flex;
+        margin: auto;
     }
 }
